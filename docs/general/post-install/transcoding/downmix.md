@@ -50,7 +50,7 @@ A custom mixing algorithm created by [Robert Collier on the Doom9 forum](https:/
 
 **Weaknesses:**
 
-- Too quite sound effects is not ideal for movies.
+- Too quiet sound effects is not ideal for movies.
 - Conversations not fully mixed into the center channel will also sound much quieter.
 
 ### RFC7845
