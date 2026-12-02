@@ -59,7 +59,7 @@
     "@docusaurus/tsconfig": "3.10.2",
     "@easyops-cn/docusaurus-search-local": "0.55.3",
     "@eslint/js": "9.39.5",
-    "@types/react": "18.3.31",
+    "@types/react": "18.3.32",
     "@types/react-helmet": "6.1.11",
     "@types/react-router-dom": "5.3.3",
     "caniuse-lite": "1.0.30001826",
