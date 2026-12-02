@@ -47,6 +47,7 @@ title: Apache
     # Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
 
     SSLEngine on
+    # Ensure you use the fullchain certificate (not only the leaf certificate) so clients like Android can verify the chain
     SSLCertificateFile /etc/letsencrypt/live/DOMAIN_NAME/fullchain.pem
     SSLCertificateKeyFile /etc/letsencrypt/live/DOMAIN_NAME/privkey.pem
     Protocols h2 http/1.1
