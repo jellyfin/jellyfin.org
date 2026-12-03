@@ -89,6 +89,8 @@ Specials can also be shown within a season if so desired. This can be helpful wh
 
 Note that this will show them in both the `Specials` season, as well as the season specified.
 
+If a special is not recognised as such, set the `season number` metadata to 0.
+
 import ThemeMedia from './\_video-theme-media.md';
 
 <ThemeMedia defaultTab="movies"/>
