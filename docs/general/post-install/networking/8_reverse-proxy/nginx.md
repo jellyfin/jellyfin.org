@@ -32,6 +32,7 @@ server {
     # Comment next line to allow TLSv1.0 and TLSv1.1 if you have very old clients
     ssl_protocols TLSv1.3 TLSv1.2;
 
+    # Ensure you use the fullchain certificate (not only the leaf certificate) so clients like Android can verify the chain
     ssl_certificate /etc/letsencrypt/live/example.org/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/example.org/privkey.pem;
     include /etc/letsencrypt/options-ssl-nginx.conf;
