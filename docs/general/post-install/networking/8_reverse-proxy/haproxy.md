@@ -11,7 +11,7 @@ title: HAProxy
 frontend jellyfin_proxy
     bind *:80
 
-# Note that haproxy requires you to concatenate the certificate and key into a single file
+# Note that haproxy requires you to concatenate the fullchain certificate (not only the leaf certificate) and key into a single file
 # Uncomment the appropriate lines after you have acquired a SSL Certificate
 #
 #  HAProxy <1.7
