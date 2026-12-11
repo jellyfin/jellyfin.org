@@ -62,7 +62,13 @@ export const Downloads: Array<Download> = [
           <pre className='margin-bottom--none'>
             <code>{`docker pull jellyfin/jellyfin:latest  # or docker pull ghcr.io/jellyfin/jellyfin:latest
 mkdir -p /srv/jellyfin/{config,cache}
-docker run -d -v /srv/jellyfin/config:/config -v /srv/jellyfin/cache:/cache -v /media:/media --net=host jellyfin/jellyfin:latest`}</code>
+docker run -d \
+  --name jellyfin \
+  --restart unless-stopped \
+  -v /srv/jellyfin/config:/config \
+  -v /srv/jellyfin/cache:/cache \
+  -v /media:/media \
+  --net=host jellyfin/jellyfin:latest`}</code>
           </pre>
         )
       },
@@ -85,7 +91,13 @@ docker run -d -v /srv/jellyfin/config:/config -v /srv/jellyfin/cache:/cache -v /
           <pre className='margin-bottom--none'>
             <code>{`docker pull jellyfin/jellyfin:unstable  # or docker pull ghcr.io/jellyfin/jellyfin:unstable
 mkdir -p /srv/jellyfin/{config,cache}
-docker run -d -v /srv/jellyfin/config:/config -v /srv/jellyfin/cache:/cache -v /media:/media --net=host jellyfin/jellyfin:unstable`}</code>
+docker run -d \
+  --name jellyfin \
+  --restart unless-stopped \
+  -v /srv/jellyfin/config:/config \
+  -v /srv/jellyfin/cache:/cache \
+  -v /media:/media \
+  --net=host jellyfin/jellyfin:latest`}</code>
           </pre>
         )
       },
