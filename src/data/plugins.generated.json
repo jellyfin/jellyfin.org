@@ -1464,12 +1464,12 @@
 			"imageUrl": "https://raw.githubusercontent.com/danieladov/jellyfin-plugin-skin-manager/master/src/img/thumb.png",
 			"category": "General",
 			"version": {
-				"version": "2.0.2.0",
-				"changelog": "Fix Version\n",
-				"targetAbi": "10.7.0.0",
-				"sourceUrl": "https://github.com/danieladov/jellyfin-plugin-skin-manager/releases/download/2.0.2/Jellyfin-Plugin-SkinManager.zip",
-				"checksum": "74df0156b96ebcb678bc9ff973a7d4f0",
-				"timestamp": "2024-11-04T23:02:52"
+				"version": "3.0.0.0",
+				"changelog": "Jellyfin 12 support (.NET 10), redesigned UI with Presets/Customize tabs, live preview, 29-skin catalog, Library (import/export & custom manifest sources), and History with automatic Custom CSS backups.",
+				"targetAbi": "12.0",
+				"sourceUrl": "https://github.com/danieladov/jellyfin-plugin-skin-manager/releases/download/3.0.0.0/Jellyfin-Plugin-SkinManager.zip",
+				"checksum": "8e19eed20efca042b14d5b8e68ac060d",
+				"timestamp": "2026-12-08T21:53:41"
 			}
 		}
 	},
@@ -1525,12 +1525,12 @@
 			"category": "Anime",
 			"imageUrl": "https://raw.githubusercontent.com/ShokoAnime/Shokofin/metadata/banner.png",
 			"version": {
-				"version": "6.0.5.11",
-				"changelog": "Only compatible with **10.11.z**.\n\nSee the [release notes](https://github.com/ShokoAnime/Shokofin/releases/tag/v6.0.5) for more info.",
-				"targetAbi": "10.11.0.0",
-				"sourceUrl": "https://github.com/ShokoAnime/Shokofin/releases/download/v6.0.5/shoko_6.0.5.0_for_10.11.zip",
-				"checksum": "42eeab4935b923a6ba7d2709b5a739f3",
-				"timestamp": "2026-03-22T19:56:40Z"
+				"version": "6.1.1.12",
+				"changelog": "Only compatible with **12.y.z**.\n\nSee the [release notes](https://github.com/ShokoAnime/Shokofin/releases/tag/v6.1.1) for more info.",
+				"targetAbi": "12.0.0.0",
+				"sourceUrl": "https://github.com/ShokoAnime/Shokofin/releases/download/v6.1.1/shoko_6.1.1.0_for_12.y.z.zip",
+				"checksum": "ccf1c4f4c199c15fb410025b83bbaa1b",
+				"timestamp": "2026-12-05T08:26:54Z"
 			}
 		}
 	},
