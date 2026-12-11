@@ -61,7 +61,7 @@ export const Downloads: Array<Download> = [
         details: (
           <pre className='margin-bottom--none'>
             <code>{`docker pull jellyfin/jellyfin:latest  # or docker pull ghcr.io/jellyfin/jellyfin:latest
-mkdir -p /srv/jellyfin/{config,cache}
+sudo mkdir -p /srv/jellyfin/{config,cache}
 docker run -d \
   --name jellyfin \
   --restart unless-stopped \
@@ -90,7 +90,7 @@ docker run -d \
         details: (
           <pre className='margin-bottom--none'>
             <code>{`docker pull jellyfin/jellyfin:unstable  # or docker pull ghcr.io/jellyfin/jellyfin:unstable
-mkdir -p /srv/jellyfin/{config,cache}
+sudo mkdir -p /srv/jellyfin/{config,cache}
 docker run -d \
   --name jellyfin \
   --restart unless-stopped \
