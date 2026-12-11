@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Setup Wizard Walkthrough
 
-This page will guide you through each step of the setup wizard.
+Open `http://localhost:8096` in a browser, provided that you used default values and want to go through setup on the same machine as the server is running.
 
 ## Select Language
 
