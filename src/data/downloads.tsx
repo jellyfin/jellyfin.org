@@ -92,7 +92,7 @@ docker run -d \
             <code>{`docker pull jellyfin/jellyfin:unstable  # or docker pull ghcr.io/jellyfin/jellyfin:unstable
 sudo mkdir -p /srv/jellyfin/{config,cache}
 docker run -d \
-  --name jellyfin \
+  --name jellyfin-unstable \
   --restart unless-stopped \
   -v /srv/jellyfin/config:/config \
   -v /srv/jellyfin/cache:/cache \
