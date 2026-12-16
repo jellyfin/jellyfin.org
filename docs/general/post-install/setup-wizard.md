@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Setup Wizard Walkthrough
 
-Open `http://localhost:8096` in a browser, provided that you used default values and want to go through setup on the same machine as the server is running.
+Open `http://<jellyfin machine IP or host name>:8096` in a browser, provided that you didn't override the port value. See [Networking](./networking/index.md) if you need additional information on how to access your Jellyfin instance.
 
 ## Select Language
 
