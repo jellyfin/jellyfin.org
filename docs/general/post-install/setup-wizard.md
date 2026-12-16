@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Setup Wizard Walkthrough
 
-This page will guide you through each step of the setup wizard.
+Open `http://<jellyfin machine IP or host name>:8096` in a browser, provided that you didn't override the port value. See [Networking](./networking/index.md) if you need additional information on how to access your Jellyfin instance.
 
 ## Select Language
 
