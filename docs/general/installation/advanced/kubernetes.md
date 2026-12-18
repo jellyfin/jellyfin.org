@@ -253,27 +253,27 @@ kubectl delete pvc -l app.kubernetes.io/name=jellyfin
 
 ### Hardware Acceleration
 
-For GPU acceleration, add device access and security context:
+For GPU acceleration, add the device to the container by specifying a GPU resource limit.
 
 ```yaml
-securityContext:
-  privileged: true
-
 resources:
   limits:
+    # For most integrated Intel GPUs:
     gpu.intel.com/i915: 1
-    # or nvidia.com/gpu: 1
-
-volumes:
-  - name: dri
-    hostPath:
-      path: /dev/dri
-
-volumeMounts:
-  - name: dri
-    mountPath: /dev/dri
+    # For newer Intel GPUs:
+    gpu.intel.com/xe: 1
+    # For nVidia GPUs:
+    nvidia.com/gpu: 1
+    # For AMD GPUs:
+    amd.com/gpu: 1
 ```
 
+This requires a GPU device plugin to be installed in your cluster. See the appropriate documentation for your GPU:
+
+- [Intel GPU device plugin for Kubernetes](https://intel.github.io/intel-device-plugins-for-kubernetes/cmd/gpu_plugin/README.html)
+- [NVIDIA device plugin for Kubernetes](https://github.com/NVIDIA/k8s-device-plugin)
+- [AMD GPU Device Plugin for Kubernetes](https://instinct.docs.amd.com/projects/k8s-device-plugin/en/latest/index.html)
+ 
 ### Multiple Media Sources
 
 Mount multiple media sources using additional volumes:
