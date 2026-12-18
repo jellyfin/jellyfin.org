@@ -253,12 +253,12 @@ kubectl delete pvc -l app.kubernetes.io/name=jellyfin
 
 ### Hardware Acceleration
 
-For GPU acceleration, simply add the GPU device to the jellyfin container.
+For GPU acceleration, add the device to the container by specifying a GPU resource limit.
 
 ```yaml
 resources:
   limits:
-    # For most integrated Intel GPUs
+    # For most integrated Intel GPUs:
     gpu.intel.com/i915: 1
     # For newer Intel GPUs:
     gpu.intel.com/xe: 1
@@ -268,11 +268,11 @@ resources:
     amd.com/gpu: 1
 ```
 
-This requires the appropriate device plugin to be installed in your cluster. See the appropriate documentation for your GPU:
+This requires a GPU device plugin to be installed in your cluster. See the appropriate documentation for your GPU:
 
-[Intel GPU device plugin for Kubernetes](https://intel.github.io/intel-device-plugins-for-kubernetes/cmd/gpu_plugin/README.html)
-[NVIDIA device plugin for Kubernetes](https://github.com/NVIDIA/k8s-device-plugin)
-[AMD GPU Device Plugin for Kubernetes](https://instinct.docs.amd.com/projects/k8s-device-plugin/en/latest/index.html)
+- [Intel GPU device plugin for Kubernetes](https://intel.github.io/intel-device-plugins-for-kubernetes/cmd/gpu_plugin/README.html)
+- [NVIDIA device plugin for Kubernetes](https://github.com/NVIDIA/k8s-device-plugin)
+- [AMD GPU Device Plugin for Kubernetes](https://instinct.docs.amd.com/projects/k8s-device-plugin/en/latest/index.html)
  
 ### Multiple Media Sources
 
