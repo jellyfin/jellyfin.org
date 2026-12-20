@@ -41,8 +41,8 @@ After setting up a media folder, you should grant the service account read & exe
 1. Right-click your media folder, and click **Properties** > **Security** > **Advanced**.
 2. Click **Add** under Principal. Click **Select a principal** and enter `NETWORK SERVICE` in the text box. Click **OK**.
 3. Under **Basic permissions** for the new principal, choose based on how you want Jellyfin to interact with your files, then Click **OK**.
-    * **Read & execute** (Recommended): Allows Jellyfin to see and play your media. This is the safest option as it prevents the server from accidentally deleting or modifying your original movie files.
-    * **Modify**: Required only if you want to use `Delete` from within the Jellyfin UI, or if you want Jellyfin to save subtitles and `.nfo` metadata files directly into your movie folders.
+    * **Read & execute** (Recommended): Allows Jellyfin to see and play your media. This is the safest option as it prevents the server from accidentally deleting or modifying your original media files.
+    * **Modify**: Only required if you want to `delete` media directly from the Jellyfin UI, or have Jellyfin save subtitles, artwork, `.nfo` metadata, or trickplay images into your media folders.
     * **Full Control**: Not recommended for media folders. This grants administrative rights that the service does not need for playback.
 4. Check the option **Replace all child object permission entries...**. Click **Apply**.
 5. Exit the menu.
