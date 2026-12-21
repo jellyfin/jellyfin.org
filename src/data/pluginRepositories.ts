@@ -121,6 +121,14 @@ export const ThirdPartyRepositories: Array<PluginRepository> = [
       'YouTube Metadata': 'https://github.com/ankenyr/jellyfin-youtube-metadata-plugin',
       'Smart Playlist': 'https://github.com/ankenyr/jellyfin-smartplaylist-plugin'
     }
+  },
+  {
+    id: 'introhater',
+    name: 'IntroHater',
+    url: 'https://introhater.com/jellyfin-repo.json',
+    includes: {
+      IntroHater: 'https://github.com/introhaterapp/IntroHater'
+    }
   }
 ];
 
