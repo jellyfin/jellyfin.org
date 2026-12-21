@@ -52,7 +52,7 @@ Series Name (year) [metadata provider id]
 
 The `year` and `metadata provider id` fields are optional, but they will help identify media more reliably.
 
-- Example with name only: `Jellyfin Documentary.mkv`
+- Example with name only: `Jellyfin Documentary`
 - Example with year: `Jellyfin Documentary (2030)`
 - Example with metadata provider id: `Jellyfin Documentary [imdbid-tt00000000]`
 - Example with both year and metadata provider id: `Jellyfin Documentary (2030) [imdbid-tt00000000]`
