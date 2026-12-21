@@ -774,6 +774,33 @@ const thirdPartyClients: Array<Client> = [
         url: 'https://jellify.app'
       }
     ]
+  },
+  {
+    id: 'plozz',
+    name: 'Plozz Player',
+    description: 'A native Jellyfin player for iPhone, iPad and Apple TV.',
+    clientType: ClientType.ThirdParty,
+    deviceTypes: [DeviceType.Mobile, DeviceType.TV],
+    platforms: [Platform.IOS, Platform.TVOS],
+    primaryLinks: [
+      {
+        id: 'app-store',
+        name: 'App Store',
+        url: 'https://apps.apple.com/app/plozz-player/id6782668147'
+      }
+    ],
+    secondaryLinks: [
+      {
+        id: 'github',
+        name: 'GitHub',
+        url: 'https://github.com/brandomoore/Plozz'
+      },
+      {
+        id: 'website',
+        name: 'Website',
+        url: 'https://plozz.app/jellyfin/'
+      }
+    ]
   }
 ];
 
