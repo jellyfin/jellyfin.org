@@ -780,8 +780,8 @@ const thirdPartyClients: Array<Client> = [
     name: 'AFinity',
     description: 'A feature-rich Android Jellyfin client built with Kotlin, Jetpack Compose, Material 3, and LibMPV.',
     clientType: ClientType.ThirdParty,
-    deviceTypes: [DeviceType.Mobile],
-    platforms: [Platform.Android],
+    deviceTypes: [DeviceType.Mobile, DeviceType.TV],
+    platforms: [Platform.Android, Platform.AndroidTV],
     primaryLinks: [
       {
         id: 'gh-downloads',
