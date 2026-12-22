@@ -774,6 +774,33 @@ const thirdPartyClients: Array<Client> = [
         url: 'https://jellify.app'
       }
     ]
+  },
+  {
+    id: 'afinity',
+    name: 'AFinity',
+    description: 'A feature-rich Android Jellyfin client built with Kotlin, Jetpack Compose, Material 3, and LibMPV.',
+    clientType: ClientType.ThirdParty,
+    deviceTypes: [DeviceType.Mobile, DeviceType.TV],
+    platforms: [Platform.Android, Platform.AndroidTV],
+    primaryLinks: [
+      {
+        id: 'gh-downloads',
+        name: 'GitHub Downloads',
+        url: 'https://github.com/MakD/AFinity/releases/latest'
+      }
+    ],
+    secondaryLinks: [
+      {
+        id: 'github',
+        name: 'GitHub',
+        url: 'https://github.com/MakD/AFinity'
+      },
+      {
+        id: 'website',
+        name: 'Website',
+        url: 'https://afinity.vercel.app'
+      }
+    ]
   }
 ];
 
