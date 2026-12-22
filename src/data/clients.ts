@@ -786,7 +786,7 @@ const thirdPartyClients: Array<Client> = [
       {
         id: 'gh-downloads',
         name: 'GitHub Downloads',
-        url: 'https://github.com/MakD/AFinity/releases'
+        url: 'https://github.com/MakD/AFinity/releases/latest'
       }
     ],
     secondaryLinks: [
@@ -794,6 +794,11 @@ const thirdPartyClients: Array<Client> = [
         id: 'github',
         name: 'GitHub',
         url: 'https://github.com/MakD/AFinity'
+      },
+      {
+        id: 'website',
+        name: 'Website',
+        url: 'https://afinity.vercel.app'
       }
     ]
   }
