@@ -73,7 +73,7 @@ import ExternalExtras from './\_video-external-extras.md';
 
 ### Show Specials
 
-Show specials can be added in the `Season 00` folder. If supported by your metadata provider those files will be matched. In case your metadata provider does not provide information about the special, it is recommended to use a name which describes the content of the special instead of naming it `Series Name S00Exy.mkv`. This is done to avoid wrong metadata being pulled for the special and to provide a proper presentation.
+Show specials can be added in the `Season 00` folder. If supported by your metadata provider those files will be matched. In case your metadata provider does not provide information about the special, it is recommended to use a name which describes the content of the special instead of naming it `Series Name S00Exy.mkv` and set the `seasonnumber` metadata field. This is done to avoid wrong metadata being pulled for the special and to provide a proper presentation.
 
 Episode numbering for specials may vary from metadata provider to metadata provider.
 
