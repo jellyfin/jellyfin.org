@@ -114,6 +114,14 @@ export const ThirdPartyRepositories: Array<PluginRepository> = [
     }
   },
   {
+    id: 'gh:Nounours-82/jellyfin-import',
+    name: 'Import',
+    url: 'https://raw.githubusercontent.com/Nounours-82/jellyfin-import/main/manifest.json',
+    includes: {
+      Import: 'https://github.com/Nounours-82/jellyfin-import'
+    }
+  },
+  {
     id: 'gh:ankenyr/jellyfin-plugin-repo',
     name: "ankenyr's Repo",
     url: 'https://raw.githubusercontent.com/ankenyr/jellyfin-plugin-repo/master/manifest.json',
