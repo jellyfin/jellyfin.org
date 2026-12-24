@@ -81,9 +81,9 @@ As always it is recommended to run the container rootless. Therefore we want to 
    AutoUpdate=registry
    PublishPort=8096:8096/tcp
    UserNS=keep-id
-   Volume=jellyfin-config:/config:Z
-   Volume=jellyfin-cache:/cache:Z
-   Volume=jellyfin-media:/media:Z
+   Volume=jellyfin-config:/config
+   Volume=jellyfin-cache:/cache
+   Volume=jellyfin-media:/media
 
    [Service]
    # Inform systemd of additional exit status
@@ -160,9 +160,9 @@ PublishPort=8096:8096/tcp
 UserNS=keep-id
 #SecurityLabelDisable=true # Only needed for older versions of container-selinux < 2.226
 AddDevice=/dev/dri/:/dev/dri/
-Volume=jellyfin-config:/config:Z
-Volume=jellyfin-cache:/cache:Z
-Volume=jellyfin-media:/media:Z
+Volume=jellyfin-config:/config
+Volume=jellyfin-cache:/cache
+Volume=jellyfin-media:/media
 
 [Service]
 # Inform systemd of additional exit status
