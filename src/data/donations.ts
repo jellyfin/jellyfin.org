@@ -60,7 +60,7 @@ export const donations: Array<DonationTarget> = [
     ],
     links: [
       {
-        url: 'https://coff.ee/venson',
+        url: 'https://buymeacoffee.com/venson',
         name: SponsorTypes.BuyMeACoffee
       }
     ]
@@ -70,7 +70,7 @@ export const donations: Array<DonationTarget> = [
     roles: [GetProjectRole(Projects.Roku, ProjectRole.SubprojectLead)],
     links: [
       {
-        url: 'https://coff.ee/1hitsong',
+        url: 'https://buymeacoffee.com/1hitsong',
         name: SponsorTypes.BuyMeACoffee
       },
       {
@@ -102,7 +102,7 @@ export const donations: Array<DonationTarget> = [
         name: SponsorTypes.GithubSponsor
       },
       {
-        url: 'https://coff.ee/nielsvanvelzen',
+        url: 'https://buymeacoffee.com/nielsvanvelzen',
         name: SponsorTypes.BuyMeACoffee
       }
     ]
@@ -116,7 +116,7 @@ export const donations: Array<DonationTarget> = [
         name: SponsorTypes.GithubSponsor
       },
       {
-        url: 'https://coff.ee/timgels',
+        url: 'https://buymeacoffee.com/timgels',
         name: SponsorTypes.BuyMeACoffee
       }
     ]
@@ -168,7 +168,7 @@ export const donations: Array<DonationTarget> = [
         name: SponsorTypes.GithubSponsor
       },
       {
-        url: 'https://coff.ee/thornbill',
+        url: 'https://buymeacoffee.com/thornbill',
         name: SponsorTypes.BuyMeACoffee
       }
     ]
