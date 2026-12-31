@@ -50,7 +50,7 @@ The series folder should be named in the following format:
 Series Name (year) [metadata provider id]
 ```
 
-The `year` and `metadata provider id` fields are optional, but they will help identify media more reliably.
+The `year` and `metadata provider id` fields are optional, but they will help identify media more reliably. If you include the year, use the year your metadata provider lists for the series, usually the year it first premiered, not the year of a later season.
 
 - Example with name only: `Jellyfin Documentary.mkv`
 - Example with year: `Jellyfin Documentary (2030)`
