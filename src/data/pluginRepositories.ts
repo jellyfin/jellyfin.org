@@ -121,6 +121,14 @@ export const ThirdPartyRepositories: Array<PluginRepository> = [
       'YouTube Metadata': 'https://github.com/ankenyr/jellyfin-youtube-metadata-plugin',
       'Smart Playlist': 'https://github.com/ankenyr/jellyfin-smartplaylist-plugin'
     }
+  },
+  {
+    id: 'gh:kontyx/kontyx-jellyfin-subtitles',
+    name: 'KONTYX Subtitles',
+    url: 'https://subs.kontyx.gr/jellyfin/manifest.json',
+    includes: {
+      'KONTYX Subtitles': 'https://github.com/kontyx/kontyx-jellyfin-subtitles'
+    }
   }
 ];
 
