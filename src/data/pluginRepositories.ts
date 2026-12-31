@@ -121,6 +121,14 @@ export const ThirdPartyRepositories: Array<PluginRepository> = [
       'YouTube Metadata': 'https://github.com/ankenyr/jellyfin-youtube-metadata-plugin',
       'Smart Playlist': 'https://github.com/ankenyr/jellyfin-smartplaylist-plugin'
     }
+  },
+  {
+    id: 'gh:krestenlaust/jellyfin-plugin-drtv',
+    name: 'DRTV Repo',
+    url: 'https://kresten.xyz/jellyfin-plugin-drtv/manifest.json',
+    includes: {
+      DRTV: 'https://github.com/krestenlaust/jellyfin-plugin-drtv'
+    }
   }
 ];
 
