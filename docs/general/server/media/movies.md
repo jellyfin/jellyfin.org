@@ -44,7 +44,7 @@ The folder containing the movie should be named in the following format:
 Movie Name (year) [metadata provider id]
 ```
 
-The `year` and `metadata provider id` fields are optional, but they will help identify media more reliably.
+The `year` and `metadata provider id` fields are optional, but they will help identify media more reliably. If you include the year, use the movie's original release year (the year it was first released), not the year of a later re-release, remaster, or edition.
 
 The video files within the folder should have the same name as the folder. I.e. if the folder is named `Super Fun Movie`, the video file within should be named `Super Fun Movie.mp4` (or any other extension), optionally with tags defined below.
 
