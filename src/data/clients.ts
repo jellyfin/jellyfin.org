@@ -774,6 +774,39 @@ const thirdPartyClients: Array<Client> = [
         url: 'https://jellify.app'
       }
     ]
+  },
+  {
+    id: 'zerk-play',
+    name: 'Zerk Play',
+    description:
+      'A free and open source client for Windows, Linux and Android TV, with an mpv based player on desktop, Seerr requests and watch together.',
+    clientType: ClientType.ThirdParty,
+    deviceTypes: [DeviceType.Desktop, DeviceType.TV],
+    platforms: [Platform.Windows, Platform.Linux, Platform.AndroidTV],
+    primaryLinks: [
+      {
+        id: 'play-store',
+        name: 'Play Store',
+        url: 'https://play.google.com/store/apps/details?id=com.zerkplay'
+      },
+      {
+        id: 'gh-downloads',
+        name: 'GitHub Downloads',
+        url: 'https://github.com/florinp93/Zerk-Play-2.0/releases/latest'
+      }
+    ],
+    secondaryLinks: [
+      {
+        id: 'github',
+        name: 'GitHub',
+        url: 'https://github.com/florinp93/Zerk-Play-2.0'
+      },
+      {
+        id: 'website',
+        name: 'Website',
+        url: 'https://zerk.digital'
+      }
+    ]
   }
 ];
 
