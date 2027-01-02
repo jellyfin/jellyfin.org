@@ -121,6 +121,14 @@ export const ThirdPartyRepositories: Array<PluginRepository> = [
       'YouTube Metadata': 'https://github.com/ankenyr/jellyfin-youtube-metadata-plugin',
       'Smart Playlist': 'https://github.com/ankenyr/jellyfin-smartplaylist-plugin'
     }
+  },
+  {
+    id: 'gh:phmg701/jellyfin-plugin-immediate-media-assets',
+    name: 'Immediate Media Assets Repo',
+    url: 'https://raw.githubusercontent.com/phmg701/jellyfin-plugin-immediate-media-assets/main/manifest.json',
+    includes: {
+      'Immediate Media Assets': 'https://github.com/phmg701/jellyfin-plugin-immediate-media-assets'
+    }
   }
 ];
 
